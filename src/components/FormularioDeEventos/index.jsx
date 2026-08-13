@@ -4,7 +4,7 @@ import { CampoDeFormulario } from "../CampoDeFormulario";
 import { Label } from "../Label";
 import { CampoDeEntrada } from "../CampoDeEntrada";
 import { ListaSuspensa } from "../ListaSuspensa";
-import { Botao } from "../botao";
+import { Botao } from "../Botao";
 
 export function FormularioDeEvento({ temas, aoSubmeter }) {
   function aoFormSubmetido(formData) {
